@@ -151,6 +151,6 @@ make verify-c
 
 ## Autores (Grupo 34)
 
-- **Gil Abreu** ([GilAbreuUM](https://github.com/GilAbreuUM)) — Entidades base e cópias profundas
-- **João Coelho** ([jpacoelho2007-cmyk](https://github.com/jpacoelho2007-cmyk)) — Validação sintática/referencial e carregador CSV
-- **Guilherme Martins** ([guitoni2007-ops](https://github.com/guitoni2007-ops)) — Estruturas de dados, catálogo, parser, escrita, queries e executáveis
+- **Gil Abreu** ([GilAbreuUM](https://github.com/GilAbreuUM))
+- **João Coelho** ([jpacoelho2007-cmyk](https://github.com/jpacoelho2007-cmyk)) 
+- **Guilherme Martins** ([guitoni2007-ops](https://github.com/guitoni2007-ops)) 
