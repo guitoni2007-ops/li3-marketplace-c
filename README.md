@@ -13,8 +13,9 @@ trabalho-pratico/
 ├── include/                  # Ficheiros de cabeçalho (.h) com tipos opacos
 ├── src/                      # Implementações (.c), main principal e main de testes
 ├── tests/                    # Testes unitários e funcionais (entidades, entrada, queries)
+├── exemplo/                  # Dataset mínimo de exemplo, input.txt e resultados esperados
 ├── resultados/               # Diretoria onde são gravados os outputs (commandN_output.txt e *_errors.csv)
-├── resultados-esperados/     # Diretoria para datasets/resultados de referência
+├── resultados-esperados/     # Diretoria para datasets/resultados de referência externos
 └── Makefile                  # Compilação rigorosa (-std=c11 -Wall -Wextra -Wpedantic -Werror -O2)
 ```
 
@@ -56,9 +57,9 @@ cd trabalho-pratico
 ./programa-principal <diretoria-dataset> <ficheiro-comandos>
 ```
 
-**Exemplo:**
+**Exemplo pronto a correr (incluído no repositório):**
 ```bash
-./programa-principal datasets/com-erros input.txt
+./programa-principal exemplo/dataset exemplo/input.txt
 ```
 
 ---
@@ -67,7 +68,13 @@ cd trabalho-pratico
 
 O `programa-testes` executa todo o fluxo do sistema, compara cada ficheiro gerado linha a linha com os ficheiros de referência fornecidos pelos docentes, mede o tempo médio de cada tipo de query (`clock_gettime`) e reporta o pico máximo de memória RAM residente utilizada (`getrusage`).
 
-#### Preparar os Datasets e Resultados Esperados
+#### Correr diretamente com o exemplo incluído
+```bash
+cd trabalho-pratico
+./programa-testes exemplo/dataset exemplo/input.txt exemplo/resultados-esperados
+```
+
+#### Preparar os Datasets Completos da UC (opcional)
 Caso tenhas os ficheiros comprimidos fornecidos na pasta `resultados-esperados/` (ou noutra diretoria), extrai-os para a estrutura esperada:
 
 ```bash

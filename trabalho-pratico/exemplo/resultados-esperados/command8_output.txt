@@ -1,0 +1,3 @@
+Bruno Costa=2026-04-02=entregue=270.00
+P000001=Teclado Mecanico=3=75.00=225.00
+P000003=Candeeiro de Mesa=1=45.00=45.00

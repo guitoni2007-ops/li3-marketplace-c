@@ -1,0 +1,3 @@
+Ana Silva;2026-03-10;paga;148.90
+P000001;Teclado Mecanico;1;79.90;79.90
+P000002;Rato Sem Fios;2;34.50;69.00
