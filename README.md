@@ -121,7 +121,7 @@ cd trabalho-pratico
 
 ## Testes Unitários e Verificação de Memória
 
-O `Makefile` disponibiliza alvos dedicados para validar a corretude funcional e a ausência de fugas de memória (*memory leaks*):
+O `Makefile` disponibiliza alvos dedicados para validar a parte funcional e a ausência de fugas de memória (*memory leaks*):
 
 ```bash
 cd trabalho-pratico
